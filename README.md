@@ -461,3 +461,65 @@ Ingest them via the MCP tool or Telegram:
 | `DB_PATH` | ❌ | `./productivity.db` | SQLite database file path |
 | `LOG_PATH` | ❌ | `./logs/app.log` | Structured JSON log output path |
 | `DEFAULT_MODE` | ❌ | `plan` | Default working mode (`focus`/`plan`/`review`) |
+
+---
+
+## Web Interface
+
+A full-stack web UI built with **FastAPI** (backend) and **React + Tailwind CSS** (frontend) sits on top of the existing agent layer without modifying any agent code.
+
+### Features
+
+- **Dashboard** — metric cards, mode selector, one-click plan generation
+- **Tasks** — filterable table with inline status updates and delete
+- **Ingest** — drag-and-drop document upload (.txt, .pdf, .md)
+- **Search** — semantic search with similarity score bars
+- **Activity Log** — recent interaction history
+
+### Running the web interface
+
+**1. Install backend dependencies**
+
+```bash
+pip install fastapi uvicorn python-multipart
+```
+
+Or install everything at once:
+
+```bash
+pip install -r requirements.txt
+```
+
+**2. Start the FastAPI backend**
+
+```bash
+uvicorn api.main:app --reload --port 8000
+```
+
+The API will be available at http://localhost:8000  
+Interactive docs: http://localhost:8000/docs
+
+**3. Install and start the React frontend**
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+The UI will be available at http://localhost:5173
+
+> The Vite dev server proxies all `/api` requests to `http://localhost:8000` automatically.
+
+### API Endpoints
+
+| Method | Path | Description |
+|--------|------|-------------|
+| GET | `/api/health` | Check SQLite and ChromaDB connectivity |
+| POST | `/api/ingest` | Upload and ingest a document |
+| GET | `/api/tasks` | List tasks (optional `?status=` filter) |
+| PATCH | `/api/tasks/{id}/status` | Update task status |
+| DELETE | `/api/tasks/{id}` | Delete a task |
+| POST | `/api/plan` | Generate a daily plan |
+| GET | `/api/search` | Semantic search (`?q=query`) |
+| GET | `/api/interactions` | Recent activity log |
