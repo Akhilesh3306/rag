@@ -1,0 +1,65 @@
+From:    jessica.hartley@acmecorp.com
+To:      alex.rivera@mycompany.com
+CC:      procurement@acmecorp.com; legal@mycompany.com
+Date:    Mon, 14 Jul 2025 09:22:41 +0000
+Subject: RE: Contract Renewal — Enterprise License Agreement (ELA-2023-0047)
+
+Hi Alex,
+
+Thank you for the follow-up. I've reviewed the updated terms with our procurement
+and legal teams over the past week, and I'm happy to report that we're ready to
+move forward with the renewal.
+
+A few outstanding items we need to resolve before we can sign:
+
+1. PRICING ADJUSTMENT
+   Our current contract locks in the per-seat price at $42/month. Given the 15%
+   volume increase we're projecting for H2 2025 (from 200 to 230 seats), we'd
+   like to negotiate a tiered discount. Could you confirm whether your team can
+   offer a rate of $38/month for 200–249 seats and $35/month for 250+ seats?
+   Please get back to us on this by July 18 so we can include it in the final
+   agreement.
+
+2. SLA AMENDMENT
+   Section 4.2 of the current agreement specifies a 99.5% uptime SLA. Based on
+   the incidents in Q1 (three outages totalling ~4 hours), we'd like to request
+   an upgrade to 99.9% uptime with a corresponding service credit clause (10%
+   monthly fee credit per 0.1% below target). Please have your legal team review
+   and respond with a redlined version of Section 4.2 by July 21.
+
+3. DATA PROCESSING ADDENDUM (DPA)
+   Our DPO has flagged that the current DPA does not explicitly cover sub-processors
+   in the EU. We need an updated DPA that lists all sub-processors and confirms
+   GDPR Article 28 compliance. This is a hard requirement for our legal team.
+   Please send the updated DPA no later than July 25.
+
+4. RENEWAL TERM
+   We're open to a 24-month renewal (vs. the 12-month you proposed) if you can
+   lock in the pricing above for the full term. Please confirm whether this is
+   possible.
+
+Once the above items are resolved, I'll route the final agreement to our CFO for
+signature. We're targeting a signed contract by August 1 to avoid any service
+interruption (current contract expires August 15).
+
+Please also send a calendar invite for a 30-minute call this week or next to
+discuss items 1 and 2 directly — I find it's faster to align on commercial terms
+over a call than over email.
+
+Looking forward to continuing our partnership.
+
+Best regards,
+Jessica Hartley
+Senior Procurement Manager, Acme Corp
+jessica.hartley@acmecorp.com | +1 (415) 555-0192
+Acme Corp | 500 Market Street, Suite 1800, San Francisco, CA 94105
+
+---
+
+TASKS TO ACTION FROM THIS EMAIL:
+- Reply to Jessica confirming tiered pricing options by July 18
+- Have legal team redline Section 4.2 (SLA) and send back by July 21
+- Send updated DPA covering EU sub-processors by July 25
+- Confirm whether 24-month renewal with locked pricing is feasible
+- Schedule 30-minute call with Jessica this week or next to discuss pricing and SLA
+- Set reminder: current contract expires August 15 — signed renewal needed by August 1

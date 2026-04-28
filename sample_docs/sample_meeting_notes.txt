@@ -1,0 +1,70 @@
+Meeting Notes — Product Roadmap Review
+======================================
+Date:       2025-07-10 (Thursday)
+Time:       2:00 PM – 3:30 PM UTC
+Location:   Zoom (link in calendar invite)
+Facilitator: Sarah Chen (Product Manager)
+Attendees:  Sarah Chen, Marcus Webb (Engineering Lead), Priya Nair (Design),
+            Tom Okafor (QA), Lena Hoffmann (Data Science), Alex Rivera (DevOps)
+
+----------------------------------------------------------------------
+AGENDA
+----------------------------------------------------------------------
+1. Q2 retrospective highlights
+2. Q3 feature priorities
+3. Infrastructure migration update
+4. Action items and owners
+
+----------------------------------------------------------------------
+DISCUSSION NOTES
+----------------------------------------------------------------------
+
+1. Q2 Retrospective Highlights
+   - Shipped the new onboarding flow 2 weeks ahead of schedule — great work from Priya and Marcus.
+   - User activation rate improved from 34% to 51% following the onboarding changes.
+   - The recommendation engine rollout was delayed due to data quality issues in the training set.
+     Lena to investigate root cause and present findings by July 18.
+   - Three P1 bugs were filed in June; all resolved within SLA. Tom noted that regression coverage
+     for the payments module is still below the 80% target.
+
+2. Q3 Feature Priorities
+   - Priority 1: Mobile push notifications (iOS + Android) — target GA by August 15.
+     Marcus to create technical spec by July 17. Priya to deliver final mockups by July 14.
+   - Priority 2: CSV export for analytics dashboard — relatively small lift, target July 31.
+     Alex to provision the S3 bucket and IAM roles needed for export storage.
+   - Priority 3: Dark mode support — design exploration only in Q3; implementation in Q4.
+   - Deprioritized: Real-time collaboration features pushed to Q1 2026 due to resource constraints.
+
+3. Infrastructure Migration Update
+   - Kubernetes migration is 70% complete. Remaining services: billing-service, notification-service.
+   - Alex confirmed billing-service migration is blocked on a vendor API compatibility issue.
+     Alex to open a support ticket with the vendor and follow up by July 12.
+   - Target completion for full migration: August 1.
+   - Post-migration, the legacy EC2 fleet will be decommissioned — estimated $3,200/month savings.
+
+4. Risks and Blockers
+   - Lena flagged that the GPU cluster quota increase request is still pending with cloud provider.
+     Without approval, the recommendation engine retraining will be delayed another 3 weeks.
+     Sarah to escalate to VP of Engineering for priority handling.
+   - Tom raised concern about test environment stability — flaky tests causing false CI failures.
+     Marcus to allocate 2 engineering days next sprint to stabilize the test pipeline.
+
+----------------------------------------------------------------------
+ACTION ITEMS
+----------------------------------------------------------------------
+Owner       | Task                                                    | Due Date
+------------|--------------------------------------------------------|----------
+Marcus      | Create technical spec for push notifications            | July 17
+Priya       | Deliver final mockups for push notifications            | July 14
+Lena        | Investigate recommendation engine data quality issues   | July 18
+Alex        | Open vendor support ticket for billing-service blocker  | July 12
+Alex        | Provision S3 bucket and IAM roles for CSV export        | July 24
+Sarah       | Escalate GPU quota request to VP of Engineering         | July 11
+Marcus      | Allocate sprint capacity to fix flaky CI tests          | July 21
+Tom         | Increase payments module regression coverage to 80%     | August 1
+
+----------------------------------------------------------------------
+NEXT MEETING
+----------------------------------------------------------------------
+Date: July 24, 2025 — same time, same link.
+Sarah will send updated agenda by July 22.

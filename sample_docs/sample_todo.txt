@@ -1,0 +1,34 @@
+Personal To-Do List — Week of 2025-07-14
+========================================
+
+HIGH PRIORITY
+-------------
+[ ] Finish Q3 budget report and send to finance team by Friday EOD
+[ ] Schedule dentist appointment — overdue since March
+[ ] Review and merge open pull requests on the auth-service repo
+[ ] Respond to client email from Acme Corp regarding contract renewal
+[ ] Set up two-factor authentication on all work accounts
+
+MEDIUM PRIORITY
+---------------
+[ ] Refactor the data pipeline script to use async I/O
+[ ] Update project README with new deployment instructions
+[ ] Buy groceries: milk, eggs, bread, coffee, olive oil, spinach
+[ ] Call mom — haven't spoken in two weeks
+[ ] Research standing desk options (budget: ~$400)
+[ ] Back up laptop to external drive
+
+LOW PRIORITY / SOMEDAY
+-----------------------
+[ ] Read "Designing Data-Intensive Applications" — currently on chapter 4
+[ ] Organize photos from last summer's trip
+[ ] Learn basic Spanish on Duolingo — 10 minutes per day
+[ ] Clean out email inbox (currently 847 unread)
+[ ] Look into home automation options for the living room lights
+
+RECURRING
+---------
+[ ] Weekly team standup notes — post to Confluence by Monday 10 AM
+[ ] Pay credit card bill — due on the 20th
+[ ] Water the plants (every 3 days)
+[ ] 30-minute walk or gym session — daily goal
